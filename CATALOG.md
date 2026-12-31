@@ -19,11 +19,13 @@ All entries in this repository are inactive templates. Copy and customize the se
 ## Administration
 
 - [Cockpit](./administration/cockpit/)
+- [Dashy](./administration/dashy/)
 
 ## Network & Access
 
 - [Authelia](./network-access/authelia/)
 - [Caddy](./network-access/caddy/)
+- [Gluetun](./network-access/gluetun/)
 
 ## Automation
 
@@ -34,6 +36,38 @@ All entries in this repository are inactive templates. Copy and customize the se
 
 - [Shared services network](./shared/network/)
 
-## Future categories
+## Media
 
-Media services such as Jellyfin will be added when a reusable template is migrated and validated.
+- [Audiobookshelf](./media/audiobookshelf/)
+- [Immich](./media/immich/)
+- [Jellyfin](./media/jellyfin/)
+
+## Media Processing
+
+- [HandBrake](./media-processing/handbrake/)
+- [MakeMKV](./media-processing/makemkv/)
+- [MKVToolNix](./media-processing/mkvtoolnix/)
+
+## Downloads
+
+- [qBittorrent](./downloads/qbittorrent/)
+
+## Security
+
+- [Vaultwarden](./security/vaultwarden/)
+
+## Development
+
+- [Forgejo](./development/forgejo/)
+
+## File Sync
+
+- [Syncthing](./file-sync/syncthing/)
+
+## Health
+
+- [SparkyFitness](./health/sparkyfitness/)
+
+## Gaming
+
+- [Minecraft](./gaming/minecraft/)

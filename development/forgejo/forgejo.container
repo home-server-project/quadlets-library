@@ -1,0 +1,20 @@
+[Unit]
+Description=Forgejo
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/forgejo /etc/localtime
+
+[Container]
+Image=data.forgejo.org/forgejo/forgejo:17
+ContainerName=forgejo
+EnvironmentFile=/etc/forgejo/forgejo.env
+Volume=/var/lib/forgejo:/data:Z
+Volume=/etc/localtime:/etc/localtime:ro
+PublishPort=127.0.0.1:3000:3000
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

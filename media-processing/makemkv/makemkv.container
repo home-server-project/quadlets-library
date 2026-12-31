@@ -1,0 +1,26 @@
+[Unit]
+Description=MakeMKV web interface
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/makemkv /srv/media
+
+[Container]
+Image=docker.io/jlesage/makemkv:v26.09.1
+ContainerName=makemkv
+EnvironmentFile=/etc/makemkv/makemkv.env
+Environment=USER_ID=1000
+Environment=GROUP_ID=1000
+Environment=TZ=Etc/UTC
+Volume=/var/lib/makemkv:/config:Z
+Volume=/srv/media:/storage
+PublishPort=127.0.0.1:5801:5800
+# For physical discs, map the matching optical and generic SCSI devices.
+# AddDevice=/dev/sr0
+# AddDevice=/dev/sg0
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

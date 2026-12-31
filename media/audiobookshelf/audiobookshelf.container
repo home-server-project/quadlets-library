@@ -1,0 +1,25 @@
+[Unit]
+Description=Audiobookshelf library
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/audiobookshelf/config /var/lib/audiobookshelf/metadata /srv/media/audiobooks /srv/media/ebooks /srv/media/podcasts
+
+[Container]
+Image=ghcr.io/advplyr/audiobookshelf:latest
+ContainerName=audiobookshelf
+Environment=AUDIOBOOKSHELF_UID=1000
+Environment=AUDIOBOOKSHELF_GID=1000
+Environment=TZ=Etc/UTC
+Volume=/var/lib/audiobookshelf/config:/config:Z
+Volume=/var/lib/audiobookshelf/metadata:/metadata:Z
+Volume=/srv/media/audiobooks:/audiobooks
+Volume=/srv/media/ebooks:/ebooks
+Volume=/srv/media/podcasts:/podcasts
+PublishPort=127.0.0.1:13378:80
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

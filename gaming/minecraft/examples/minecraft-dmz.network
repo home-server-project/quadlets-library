@@ -1,0 +1,11 @@
+# Optional. Replace the bridge and documentation addresses before use.
+[Network]
+NetworkName=minecraft-dmz
+Driver=bridge
+PodmanArgs=--interface-name=br-dmz
+Subnet=192.0.2.0/24
+Gateway=192.0.2.1
+IPRange=192.0.2.128/26
+DisableDNS=true
+Options=mode=unmanaged
+Options=mtu=1500

@@ -1,0 +1,18 @@
+[Unit]
+Description=Immich machine learning
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/immich/cache
+
+[Container]
+Image=ghcr.io/immich-app/immich-machine-learning:v3
+ContainerName=immich-machine-learning
+Network=immich.network
+Volume=/var/lib/immich/cache:/cache:Z
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

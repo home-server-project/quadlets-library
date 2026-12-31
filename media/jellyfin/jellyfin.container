@@ -1,0 +1,27 @@
+[Unit]
+Description=Jellyfin media server
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/jellyfin/config /var/lib/jellyfin/cache /srv/media
+
+[Container]
+Image=docker.io/jellyfin/jellyfin:latest
+ContainerName=jellyfin
+Environment=TZ=Etc/UTC
+Volume=/var/lib/jellyfin/config:/config:Z
+Volume=/var/lib/jellyfin/cache:/cache:Z
+Volume=/srv/media:/media:ro
+PublishPort=8096:8096
+# Optional LAN discovery
+# PublishPort=7359:7359/udp
+# PublishPort=1900:1900/udp
+# Optional hardware acceleration. Check device access before enabling.
+# AddDevice=/dev/dri/renderD128:/dev/dri/renderD128
+# GroupAdd=render
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

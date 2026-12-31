@@ -18,10 +18,18 @@ This repository is a shared library of inactive Quadlet templates. The templates
 ## Categories
 
 - [Monitoring](./monitoring/) - metrics, logs, alerting, probes, exporters, and availability monitoring.
-- [Administration](./administration/) - host administration interfaces.
-- [Network & Access](./network-access/) - reverse proxy and authentication services.
+- [Administration](./administration/) - dashboards and host administration interfaces.
+- [Network & Access](./network-access/) - reverse proxies, authentication and VPN services.
 - [Automation](./automation/) - workflow and diagnostic automation.
 - [Shared](./shared/) - reusable Quadlet definitions shared by multiple services.
+- [Media](./media/) - Audiobookshelf, Immich, Jellyfin.
+- [Media Processing](./media-processing/) - HandBrake, MakeMKV, MKVToolNix.
+- [Downloads](./downloads/) - qBittorrent.
+- [Security](./security/) - Vaultwarden.
+- [Development](./development/) - Forgejo.
+- [File Sync](./file-sync/) - Syncthing.
+- [Health](./health/) - SparkyFitness.
+- [Gaming](./gaming/) - Minecraft.
 
 See [CATALOG.md](./CATALOG.md) for the complete service index.
 
@@ -34,3 +42,11 @@ A service directory can contain:
 - `examples/` with safe example configuration.
 
 The library favors simple copy-and-customize templates over a deployment framework. Any system with Podman Quadlet support can consume the templates independently.
+
+## Before starting a service
+
+- Copy only the selected units. Include any referenced network files. Leave optional examples out unless configured.
+- Create the host directories listed in Volume entries. Adjust IDs, ownership, permissions and mount dependencies together. Remove unused mounts and their RequiresMountsFor paths.
+- Review SELinux labels. Use private labels only for dedicated directories. Grant access to shared media separately and restrict writable mounts to the folders needed.
+- For each EnvironmentFile, copy the matching example to the indicated path without the .example suffix. Restrict it to the administrator (mode 0600), fill required values and replace example URLs. Keep credentials out of Git.
+- Review every PublishPort before activation. Entries without a host address listen on all interfaces. Loopback bindings are for local access or a local reverse proxy.

@@ -1,0 +1,21 @@
+[Unit]
+Description=SparkyFitness server
+Wants=network-online.target
+After=network-online.target sparkyfitness-db.service
+Requires=sparkyfitness-db.service
+RequiresMountsFor=/var/lib/sparkyfitness/backup /var/lib/sparkyfitness/uploads
+
+[Container]
+Image=ghcr.io/codewithcj/sparkyfitness-server:latest
+ContainerName=sparkyfitness-server
+Network=sparkyfitness.network
+EnvironmentFile=/etc/sparkyfitness/server.env
+Volume=/var/lib/sparkyfitness/backup:/app/backup:Z
+Volume=/var/lib/sparkyfitness/uploads:/app/SparkyFitnessServer/uploads:Z
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
