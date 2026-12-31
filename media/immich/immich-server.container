@@ -1,0 +1,24 @@
+[Unit]
+Description=Immich server
+Wants=network-online.target
+After=network-online.target immich-postgres.service immich-redis.service
+Requires=immich-postgres.service immich-redis.service
+RequiresMountsFor=/var/lib/immich/library /etc/localtime
+
+[Container]
+Image=ghcr.io/immich-app/immich-server:v3
+ContainerName=immich-server
+Network=immich.network
+EnvironmentFile=/etc/immich/server.env
+Volume=/var/lib/immich/library:/data:Z
+Volume=/etc/localtime:/etc/localtime:ro
+PublishPort=2283:2283
+# Optional hardware acceleration. Check device access before enabling.
+# AddDevice=/dev/dri/renderD128:/dev/dri/renderD128
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
