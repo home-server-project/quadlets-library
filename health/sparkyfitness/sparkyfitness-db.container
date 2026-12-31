@@ -1,0 +1,22 @@
+[Unit]
+Description=SparkyFitness db
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/sparkyfitness/postgres
+
+[Container]
+Image=docker.io/library/postgres:16-alpine
+ContainerName=sparkyfitness-db
+Network=sparkyfitness.network
+EnvironmentFile=/etc/sparkyfitness/db.env
+Volume=/var/lib/sparkyfitness/postgres:/var/lib/postgresql/data:Z
+HealthCmd=pg_isready -U sparky -d sparkyfitness
+HealthInterval=10s
+HealthRetries=5
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

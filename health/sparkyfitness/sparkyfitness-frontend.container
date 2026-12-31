@@ -1,0 +1,19 @@
+[Unit]
+Description=SparkyFitness frontend
+Wants=network-online.target
+After=network-online.target sparkyfitness-server.service
+Requires=sparkyfitness-server.service
+
+[Container]
+Image=ghcr.io/codewithcj/sparkyfitness-frontend:latest
+ContainerName=sparkyfitness-frontend
+Network=sparkyfitness.network
+EnvironmentFile=/etc/sparkyfitness/frontend.env
+PublishPort=127.0.0.1:8020:80
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
