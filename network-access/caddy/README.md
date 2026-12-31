@@ -21,3 +21,9 @@ tls {
 ```
 
 Use [networking guidance](../../NETWORKING.md) when proxying a service that publishes only to host loopback.
+
+| Quadlet | Image tag |
+|---|---|
+| [caddy.container](./caddy.container) | `ghcr.io/home-server-project/caddy-cloudflare:stable` |
+
+[Shared network](../../shared/network/) · [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

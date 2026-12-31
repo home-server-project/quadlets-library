@@ -17,3 +17,9 @@ The template joins `services.network` as `authelia` and also publishes `127.0.0.
 4. Validate the completed configuration with `authelia config validate --config /config/configuration.yml` inside the configured container. Connect a TLS proxy to the authentication portal and configure authorization checks on each protected route. Prevent clients from bypassing the proxy. Test anonymous denial and authenticated access.
 
 The sample permits one-factor access to one named application and denies other domains. See [Authelia configuration](https://www.authelia.com/configuration/prologue/introduction/).
+
+| Quadlet | Image tag |
+|---|---|
+| [authelia.container](./authelia.container) | `docker.io/authelia/authelia:latest` |
+
+[Shared network](../../shared/network/) · [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

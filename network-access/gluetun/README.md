@@ -7,3 +7,5 @@ Copy [gluetun.env.example](./examples/gluetun.env.example) to /etc/gluetun/gluet
 Check tunnel connectivity before starting [qBittorrent](../../downloads/qbittorrent/). Port 8080 on loopback belongs to the optional client. Remove that mapping when unused. Keep the control API disabled unless authentication is configured. Other containers sharing this network namespace must publish ports through Gluetun.
 
 [Upstream documentation](https://github.com/qdm12/gluetun-wiki)
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

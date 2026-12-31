@@ -9,3 +9,5 @@ Finish the installer privately through the loopback listener on port 3000. Choos
 For optional Git over SSH, disable the DISABLE_SSH flag and publish a free host port to container TCP 22. Set FORGEJO__server__SSH_PORT to the advertised host port and check the clone URL.
 
 [Upstream documentation](https://forgejo.org/docs/latest/admin/installation/docker/)
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

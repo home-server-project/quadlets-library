@@ -1,6 +1,6 @@
 # Quadlets Catalog
 
-All entries in this repository are inactive templates. Copy and customize the service you need before activation.
+Each entry opens a service guide. Multi-container applications include their related units in the same directory. See [configuration](./CONFIGURATION.md) and [networking](./NETWORKING.md) before installing local copies.
 
 ## Monitoring
 
@@ -13,7 +13,7 @@ All entries in this repository are inactive templates. Copy and customize the se
 - [NUT Exporter](./monitoring/nut-exporter/)
 - [Prometheus](./monitoring/prometheus/)
 - [SNMP Exporter](./monitoring/snmp-exporter/)
-- [Uptime Kuma](./monitoring/uptime-kuma/)
+- [Uptime Kuma](./monitoring/uptime-kuma/) — version 2, TCP 3001 on the shared bridge
 - [VictoriaMetrics](./monitoring/victoriametrics/)
 
 ## Administration

@@ -13,3 +13,5 @@ Choose one mode in the local copy.
 Complete administrator setup before making the dashboard accessible to others. Preserve WebSocket upgrades through the proxy. For a local time zone, add `Environment=TZ=Etc/UTC` and adjust it as needed.
 
 [Upstream installation](https://github.com/louislam/uptime-kuma#installation)
+
+[Shared network](../../shared/network/) · [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

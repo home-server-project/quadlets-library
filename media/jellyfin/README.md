@@ -9,3 +9,5 @@ TCP 8096 listens on all interfaces. Limit access before completing the first-run
 For optional transcoding, check the render device and group on the host, adapt the commented directives and enable the corresponding accelerator in playback settings. Verify with a transcode.
 
 [Upstream documentation](https://jellyfin.org/docs/general/installation/container/)
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

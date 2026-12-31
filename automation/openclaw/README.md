@@ -13,3 +13,9 @@ The example configuration intentionally disables elevated tools, browser control
 Copy [openclaw.env.example](./examples/openclaw.env.example) to /etc/openclaw/openclaw.env and [openclaw.json.example](./examples/openclaw.json.example) to /var/lib/openclaw/openclaw.json. Set a unique gateway token, select a model available to your provider account and configure provider credentials locally.
 
 For Telegram, provide a dedicated bot token and replace both numeric user ID markers. Otherwise disable the Telegram channel and remove its owner and allowlist entries. Limit access to the gateway on TCP 18789 to trusted clients.
+
+| Quadlet | Image tag |
+|---|---|
+| [openclaw.container](./openclaw.container) | `ghcr.io/openclaw/openclaw:latest` |
+
+[Shared network](../../shared/network/) · [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

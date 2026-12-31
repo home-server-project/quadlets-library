@@ -9,3 +9,11 @@ Complete setup locally on port 11000 or through a secured proxy. Keep the instal
 After setup, schedule `podman exec --user www-data nextcloud-app php -f /var/www/html/cron.php` every five minutes as the account managing the container. Select Cron in the administration settings and check the last run time.
 
 Back up the HTML volume and database together. Upgrade one major version at a time. Review the [image settings](https://github.com/nextcloud/docker) and [background job guide](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/background_jobs_configuration.html).
+
+| Quadlet | Image tag |
+|---|---|
+| [nextcloud-app.container](./nextcloud-app.container) | `docker.io/library/nextcloud:35-apache` |
+| [nextcloud-postgres.container](./nextcloud-postgres.container) | `docker.io/library/postgres:16-alpine` |
+| [nextcloud-redis.container](./nextcloud-redis.container) | `docker.io/library/redis:7-alpine` |
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

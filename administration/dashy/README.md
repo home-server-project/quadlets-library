@@ -7,3 +7,5 @@ Create /var/lib/dashy and grant the configured PUID and PGID write access. Place
 Open http://127.0.0.1:8085 and verify that changes survive a restart. Use an authenticated proxy for remote access.
 
 [Upstream documentation](https://dashy.to/docs/)
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

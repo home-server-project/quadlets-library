@@ -7,3 +7,5 @@ Copy [handbrake.env.example](./examples/handbrake.env.example) to /etc/handbrake
 The template maps /srv/media to /storage with write access. Narrow the mount to a working directory where possible. Select a writable output folder separate from the source. For hardware encoding, map only the required device, grant access to its group and confirm that the encoder appears in the application.
 
 [Upstream documentation](https://github.com/jlesage/docker-handbrake)
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

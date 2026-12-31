@@ -8,3 +8,9 @@ Additional auth configuration: `/etc/snmp-exporter/snmp-auth.yml`.
 The template joins `services.network` as `snmp-exporter` and does not publish port 9116 on the host.
 
 Copy [snmp.env.example](./examples/snmp.env.example) and [snmp-auth.yml](./examples/snmp-auth.yml) to the paths above. Set both local passwords and match the security name and algorithms to the device. Use the monitoring_v3 auth profile in the scrape request.
+
+| Quadlet | Image tag |
+|---|---|
+| [snmp-exporter.container](./snmp-exporter.container) | `quay.io/prometheus/snmp-exporter:latest` |
+
+[Shared network](../../shared/network/) · [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

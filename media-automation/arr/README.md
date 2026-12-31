@@ -15,3 +15,11 @@ For the [qBittorrent template](../../downloads/qbittorrent/), make these changes
 3. Start Gluetun before qBittorrent. From Sonarr and Radarr use host `gluetun` and port 8080 with the client's credentials. The host loopback binding is for local administration. Verify VPN routing before use.
 
 See the LinuxServer image guides for [Prowlarr](https://docs.linuxserver.io/images/docker-prowlarr/), [Sonarr](https://docs.linuxserver.io/images/docker-sonarr/) and [Radarr](https://docs.linuxserver.io/images/docker-radarr/).
+
+| Quadlet | Image tag |
+|---|---|
+| [prowlarr.container](./prowlarr.container) | `lscr.io/linuxserver/prowlarr:latest` |
+| [radarr.container](./radarr.container) | `lscr.io/linuxserver/radarr:latest` |
+| [sonarr.container](./sonarr.container) | `lscr.io/linuxserver/sonarr:latest` |
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

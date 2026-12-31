@@ -8,3 +8,12 @@ Install the network and four containers together. The database and Redis use the
 4. Configure a proxy to serve static and media files. The optional Caddy example assumes host networking. For a containerized proxy, mount both directories read-only at the indicated paths and use a reachable backend. Verify a stylesheet as well as the login page.
 
 The sample serves media to anyone with the URL. Restrict proxy access for private uploads. Only trust forwarded headers from the proxy. This stack runs a worker without a periodic scheduler or PowerSync. See the [upstream deployment](https://github.com/wger-project/docker) for those components.
+
+| Quadlet | Image tag |
+|---|---|
+| [wger-cache.container](./wger-cache.container) | `docker.io/library/redis:7-alpine` |
+| [wger-celery.container](./wger-celery.container) | `docker.io/wger/server:latest` |
+| [wger-db.container](./wger-db.container) | `docker.io/library/postgres:16-alpine` |
+| [wger-web.container](./wger-web.container) | `docker.io/wger/server:latest` |
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

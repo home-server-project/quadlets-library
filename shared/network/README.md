@@ -7,3 +7,5 @@ Services in this library that need private container-to-container communication 
 Copy `services.network` to `/etc/containers/systemd/` before activating services that reference it.
 
 The network is intentionally not marked internal because monitoring, authentication, automation, certificate, and update workflows may need outbound access.
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

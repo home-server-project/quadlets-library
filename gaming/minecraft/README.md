@@ -17,3 +17,9 @@ DNS=192.0.2.1
 ```
 
 A direct network attachment bypasses host port publishing. Allow only the game port from clients and block RCON on the DMZ firewall.
+
+| Quadlet | Image tag |
+|---|---|
+| [minecraft.container](./minecraft.container) | `docker.io/itzg/minecraft-server:stable` |
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

@@ -7,3 +7,5 @@ Copy [vaultwarden.env.example](./examples/vaultwarden.env.example) to /etc/vault
 Route a trusted TLS proxy to the loopback listener on port 8222. Public registration is disabled. If needed, restrict access to the setup operator before temporarily enabling signup. Disable signup and restart the service before opening access. Leave the admin interface disabled unless configured with a separate strong admin token.
 
 [Upstream documentation](https://github.com/dani-garcia/vaultwarden/wiki)
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

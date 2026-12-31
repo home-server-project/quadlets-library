@@ -9,3 +9,10 @@ Install netbird.network and both containers. Copy config.yaml.example and dashbo
 - Restrict dashboard access during setup. Create the initial administrator before wider exposure. Verify sign-in, client enrollment and connectivity from another network.
 
 See the [external proxy guide](https://docs.netbird.io/selfhosted/reverse-proxy) and the [upstream configuration generator](https://github.com/netbirdio/netbird/blob/v0.86.1/infrastructure_files/getting-started.sh).
+
+| Quadlet | Image tag |
+|---|---|
+| [netbird-dashboard.container](./netbird-dashboard.container) | `docker.io/netbirdio/dashboard:latest` |
+| [netbird-server.container](./netbird-server.container) | `docker.io/netbirdio/netbird-server:latest` |
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

@@ -7,3 +7,5 @@ Copy [makemkv.env.example](./examples/makemkv.env.example) to /etc/makemkv/makem
 The template maps /srv/media to /storage with write access. Narrow the mount to a working directory where possible. For a physical disc, identify the matching optical drive and generic SCSI node. Adjust both commented AddDevice lines and check permissions. Leave both disabled for file-based input.
 
 [Upstream documentation](https://github.com/jlesage/docker-makemkv)
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

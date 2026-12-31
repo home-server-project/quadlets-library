@@ -13,3 +13,9 @@ Copy [alertmanager.yml](./examples/alertmanager.yml) into /etc/alertmanager. Che
 ## Optional Telegram receiver
 
 Use [alertmanager-telegram.yml.example](./examples/alertmanager-telegram.yml.example) instead of the local configuration. Replace the entire quoted chat ID with an unquoted integer. Store the bot token in /etc/alertmanager/secrets/telegram-bot-token, grant read access to the container user and uncomment the matching Volume line. Check the finished file with `amtool check-config` and confirm delivery of a test alert.
+
+| Quadlet | Image tag |
+|---|---|
+| [alertmanager.container](./alertmanager.container) | `docker.io/prom/alertmanager:latest` |
+
+[Shared network](../../shared/network/) · [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

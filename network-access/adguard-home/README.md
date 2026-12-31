@@ -7,3 +7,9 @@
 For optional host networking, remove every PublishPort entry and use `Network=host`. Check port conflicts and limit access with the host firewall before setup. Select the actual host interfaces in the wizard. Host networking exposes listeners directly and may be useful for DHCP.
 
 See the [upstream networking guide](https://github.com/AdguardTeam/AdGuardHome/wiki/Docker).
+
+| Quadlet | Image tag |
+|---|---|
+| [adguard-home.container](./adguard-home.container) | `docker.io/adguard/adguardhome:latest` |
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)
