@@ -19,7 +19,7 @@ This repository is a shared library of inactive Quadlet templates. The templates
 
 - [Monitoring](./monitoring/) - metrics, logs, alerting, probes, exporters, and availability monitoring.
 - [Administration](./administration/) - dashboards and host administration interfaces.
-- [Network & Access](./network-access/) - reverse proxies, authentication and VPN services.
+- [Network & Access](./network-access/) - DNS, reverse proxies, authentication and VPN services.
 - [Automation](./automation/) - workflow and diagnostic automation.
 - [Shared](./shared/) - reusable Quadlet definitions shared by multiple services.
 - [Media](./media/) - Audiobookshelf, Immich, Jellyfin.
@@ -27,11 +27,12 @@ This repository is a shared library of inactive Quadlet templates. The templates
 - [Downloads](./downloads/) - qBittorrent.
 - [Security](./security/) - Vaultwarden.
 - [Development](./development/) - Forgejo.
-- [File Sync](./file-sync/) - Nextcloud, Syncthing.
+- [File Sync](./file-sync/) - Nextcloud, OpenCloud, Syncthing.
 - [Health](./health/) - SparkyFitness, wger.
 - [Gaming](./gaming/) - Minecraft.
 - [Media Automation](./media-automation/) - Prowlarr, Sonarr, Radarr.
 - [Home Automation](./home-automation/) - Home Assistant.
+- [Documents](./documents/) - BentoPDF, Paperless-ngx, Stirling PDF.
 - [Notifications](./notifications/) - ntfy.
 
 See [CATALOG.md](./CATALOG.md) for the complete service index.

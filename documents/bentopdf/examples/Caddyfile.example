@@ -1,0 +1,7 @@
+pdf.example.com {
+	header {
+		Cross-Origin-Opener-Policy same-origin
+		Cross-Origin-Embedder-Policy require-corp
+	}
+	reverse_proxy 127.0.0.1:8095
+}

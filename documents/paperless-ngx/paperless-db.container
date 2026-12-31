@@ -1,0 +1,23 @@
+[Unit]
+Description=Paperless PostgreSQL database
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/paperless/postgres
+
+[Container]
+Image=docker.io/library/postgres:18
+ContainerName=paperless-db
+Network=paperless-backend.network
+EnvironmentFile=/etc/paperless/postgres.env
+Volume=/var/lib/paperless/postgres:/var/lib/postgresql:Z
+HealthCmd=pg_isready -U paperless -d paperless
+HealthInterval=10s
+HealthRetries=5
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target

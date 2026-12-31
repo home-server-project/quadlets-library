@@ -1,0 +1,19 @@
+[Unit]
+Description=Paperless Valkey broker
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/paperless/broker
+
+[Container]
+Image=docker.io/valkey/valkey:9-alpine
+ContainerName=paperless-broker
+Network=paperless-backend.network
+Volume=/var/lib/paperless/broker:/data:Z
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target

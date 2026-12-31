@@ -20,12 +20,15 @@ All entries in this repository are inactive templates. Copy and customize the se
 
 - [Cockpit](./administration/cockpit/)
 - [Dashy](./administration/dashy/)
+- [Homarr](./administration/homarr/)
 
 ## Network & Access
 
+- [AdGuard Home](./network-access/adguard-home/)
 - [Authelia](./network-access/authelia/)
 - [Caddy](./network-access/caddy/)
 - [Gluetun](./network-access/gluetun/)
+- [NetBird](./network-access/netbird/)
 
 ## Automation
 
@@ -63,6 +66,7 @@ All entries in this repository are inactive templates. Copy and customize the se
 ## File Sync
 
 - [Nextcloud](./file-sync/nextcloud/)
+- [OpenCloud](./file-sync/opencloud/)
 - [Syncthing](./file-sync/syncthing/)
 
 ## Health
@@ -85,3 +89,9 @@ All entries in this repository are inactive templates. Copy and customize the se
 ## Notifications
 
 - [ntfy](./notifications/ntfy/)
+
+## Documents
+
+- [BentoPDF](./documents/bentopdf/)
+- [Paperless-ngx](./documents/paperless-ngx/)
+- [Stirling PDF](./documents/stirling-pdf/)

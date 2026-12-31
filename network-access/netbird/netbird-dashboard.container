@@ -1,0 +1,20 @@
+[Unit]
+Description=NetBird dashboard
+Wants=network-online.target
+After=network-online.target netbird-server.service
+Requires=netbird-server.service
+
+[Container]
+Image=docker.io/netbirdio/dashboard:latest
+ContainerName=netbird-dashboard
+Network=netbird.network
+EnvironmentFile=/etc/netbird/dashboard.env
+PublishPort=127.0.0.1:8030:80
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target

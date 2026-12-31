@@ -1,0 +1,24 @@
+[Unit]
+Description=Stirling PDF
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/etc/stirling-pdf/configs /var/lib/stirling-pdf/logs /var/lib/stirling-pdf/customFiles /var/lib/stirling-pdf/pipeline /var/lib/stirling-pdf/storage /var/lib/stirling-pdf/tessdata
+
+[Container]
+Image=docker.stirlingpdf.com/stirlingtools/stirling-pdf:latest
+ContainerName=stirling-pdf
+Volume=/etc/stirling-pdf/configs:/configs:Z
+Volume=/var/lib/stirling-pdf/logs:/logs:Z
+Volume=/var/lib/stirling-pdf/customFiles:/customFiles:Z
+Volume=/var/lib/stirling-pdf/pipeline:/pipeline:Z
+Volume=/var/lib/stirling-pdf/storage:/storage:Z
+Volume=/var/lib/stirling-pdf/tessdata:/usr/share/tessdata:Z
+PublishPort=127.0.0.1:8090:8080
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target

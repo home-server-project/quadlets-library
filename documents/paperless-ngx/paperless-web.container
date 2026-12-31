@@ -1,0 +1,26 @@
+[Unit]
+Description=Paperless-ngx document management
+Wants=network-online.target
+After=network-online.target paperless-db.service paperless-broker.service paperless-gotenberg.service paperless-tika.service
+Requires=paperless-db.service paperless-broker.service paperless-gotenberg.service paperless-tika.service
+RequiresMountsFor=/var/lib/paperless/data /var/lib/paperless/media /var/lib/paperless/export /var/lib/paperless/consume
+
+[Container]
+Image=ghcr.io/paperless-ngx/paperless-ngx:latest
+ContainerName=paperless-web
+Network=paperless-backend.network
+Network=paperless-processing.network
+EnvironmentFile=/etc/paperless/paperless.env
+Volume=/var/lib/paperless/data:/usr/src/paperless/data:Z
+Volume=/var/lib/paperless/media:/usr/src/paperless/media:Z
+Volume=/var/lib/paperless/export:/usr/src/paperless/export:Z
+Volume=/var/lib/paperless/consume:/usr/src/paperless/consume:Z
+PublishPort=127.0.0.1:8025:8000
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target

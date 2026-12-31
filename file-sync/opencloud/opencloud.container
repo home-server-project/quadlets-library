@@ -1,0 +1,24 @@
+[Unit]
+Description=OpenCloud file service
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/etc/opencloud/config /var/lib/opencloud
+
+[Container]
+Image=docker.io/opencloudeu/opencloud-rolling:latest
+ContainerName=opencloud
+Network=opencloud.network
+User=1000:1000
+EnvironmentFile=/etc/opencloud/opencloud.env
+Volume=/etc/opencloud/config:/etc/opencloud:Z
+Volume=/var/lib/opencloud:/var/lib/opencloud:Z
+Exec=server
+PublishPort=127.0.0.1:9200:9200
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target
