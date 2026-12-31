@@ -25,7 +25,6 @@ Volume=/var/lib/openclaw:/home/node/.openclaw:Z
 Volume=/var/lib/openclaw-auth:/home/node/.config/openclaw:Z
 DropCapability=all
 NoNewPrivileges=true
-Memory=2g
 PidsLimit=512
 RunInit=true
 HealthCmd=node dist/docker-healthcheck.js
@@ -36,6 +35,7 @@ HealthStartPeriod=20s
 Exec=node openclaw.mjs gateway --bind lan --port 18789
 
 [Service]
+MemoryMax=2G
 Restart=on-failure
 TimeoutStartSec=300
 

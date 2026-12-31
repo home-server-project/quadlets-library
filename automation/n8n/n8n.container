@@ -13,7 +13,6 @@ EnvironmentFile=/etc/n8n/n8n.env
 Volume=/var/lib/n8n:/home/node/.n8n:Z
 DropCapability=all
 NoNewPrivileges=true
-Memory=2g
 PidsLimit=512
 HealthCmd=wget --spider -q http://127.0.0.1:5678/healthz
 HealthInterval=30s
@@ -22,6 +21,7 @@ HealthRetries=5
 HealthStartPeriod=60s
 
 [Service]
+MemoryMax=2G
 Restart=always
 TimeoutStartSec=300
 
