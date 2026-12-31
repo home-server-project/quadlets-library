@@ -1,0 +1,19 @@
+[Unit]
+Description=wger Redis cache and task queue
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/wger/redis
+
+[Container]
+Image=docker.io/library/redis:7-alpine
+ContainerName=wger-cache
+Network=wger.network
+NetworkAlias=cache
+Volume=/var/lib/wger/redis:/data:Z
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
