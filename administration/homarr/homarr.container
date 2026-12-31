@@ -1,0 +1,20 @@
+[Unit]
+Description=Homarr dashboard
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/homarr
+
+[Container]
+Image=ghcr.io/homarr-labs/homarr:latest
+ContainerName=homarr
+EnvironmentFile=/etc/homarr/homarr.env
+Volume=/var/lib/homarr:/appdata:Z
+PublishPort=127.0.0.1:7575:7575
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target
