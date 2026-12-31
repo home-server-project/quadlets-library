@@ -1,0 +1,22 @@
+[Unit]
+Description=Nextcloud database
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/nextcloud/postgres
+
+[Container]
+Image=docker.io/library/postgres:16-alpine
+ContainerName=nextcloud-postgres
+Network=nextcloud.network
+EnvironmentFile=/etc/nextcloud/postgres.env
+Volume=/var/lib/nextcloud/postgres:/var/lib/postgresql/data:Z
+HealthCmd=pg_isready -U nextcloud -d nextcloud
+HealthInterval=10s
+HealthRetries=5
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

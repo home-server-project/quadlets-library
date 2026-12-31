@@ -1,0 +1,16 @@
+[Unit]
+Description=Nextcloud cache and file locking
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+Image=docker.io/library/redis:7-alpine
+ContainerName=nextcloud-redis
+Network=nextcloud.network
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
