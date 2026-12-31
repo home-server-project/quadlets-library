@@ -1,0 +1,24 @@
+[Unit]
+Description=Minecraft Java server
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/minecraft
+
+[Container]
+Image=docker.io/itzg/minecraft-server:stable
+ContainerName=minecraft
+EnvironmentFile=/etc/minecraft/minecraft.env
+Volume=/var/lib/minecraft:/data:Z
+PublishPort=25565:25565/tcp
+StopTimeout=180
+LogDriver=journald
+
+[Service]
+Restart=always
+RestartSec=10
+MemoryMax=12G
+TimeoutStartSec=900
+TimeoutStopSec=240
+
+[Install]
+WantedBy=multi-user.target
