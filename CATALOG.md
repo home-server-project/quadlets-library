@@ -62,12 +62,26 @@ All entries in this repository are inactive templates. Copy and customize the se
 
 ## File Sync
 
+- [Nextcloud](./file-sync/nextcloud/)
 - [Syncthing](./file-sync/syncthing/)
 
 ## Health
 
 - [SparkyFitness](./health/sparkyfitness/)
+- [wger](./health/wger/)
 
 ## Gaming
 
 - [Minecraft](./gaming/minecraft/)
+
+## Media Automation
+
+- [Prowlarr, Sonarr and Radarr](./media-automation/arr/)
+
+## Home Automation
+
+- [Home Assistant](./home-automation/home-assistant/)
+
+## Notifications
+
+- [ntfy](./notifications/ntfy/)

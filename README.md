@@ -27,9 +27,12 @@ This repository is a shared library of inactive Quadlet templates. The templates
 - [Downloads](./downloads/) - qBittorrent.
 - [Security](./security/) - Vaultwarden.
 - [Development](./development/) - Forgejo.
-- [File Sync](./file-sync/) - Syncthing.
-- [Health](./health/) - SparkyFitness.
+- [File Sync](./file-sync/) - Nextcloud, Syncthing.
+- [Health](./health/) - SparkyFitness, wger.
 - [Gaming](./gaming/) - Minecraft.
+- [Media Automation](./media-automation/) - Prowlarr, Sonarr, Radarr.
+- [Home Automation](./home-automation/) - Home Assistant.
+- [Notifications](./notifications/) - ntfy.
 
 See [CATALOG.md](./CATALOG.md) for the complete service index.
 
