@@ -1,0 +1,24 @@
+[Unit]
+Description=Gluetun VPN gateway
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/gluetun
+
+[Container]
+Image=docker.io/qmcgaw/gluetun:latest
+ContainerName=gluetun
+AddCapability=NET_ADMIN
+AddDevice=/dev/net/tun
+EnvironmentFile=/etc/gluetun/gluetun.env
+Volume=/var/lib/gluetun:/gluetun:Z
+# qBittorrent web interface. Remove if unused.
+PublishPort=127.0.0.1:8080:8080
+# Optional control API. Configure authentication first.
+# PublishPort=127.0.0.1:8000:8000
+
+[Service]
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
