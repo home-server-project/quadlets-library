@@ -1,0 +1,17 @@
+[Unit]
+Description=BentoPDF browser tools
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+Image=ghcr.io/alam00000/bentopdf-simple:latest
+ContainerName=bentopdf
+PublishPort=127.0.0.1:8095:8080
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target
