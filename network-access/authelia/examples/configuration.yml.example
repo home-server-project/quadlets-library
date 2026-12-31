@@ -1,0 +1,20 @@
+server:
+  address: tcp://0.0.0.0:9091/
+authentication_backend:
+  file:
+    path: /config/users_database.yml
+access_control:
+  default_policy: deny
+  rules:
+    - domain: app.example.com
+      policy: one_factor
+session:
+  cookies:
+    - domain: example.com
+      authelia_url: https://auth.example.com
+storage:
+  local:
+    path: /data/db.sqlite3
+notifier:
+  filesystem:
+    filename: /data/notifications.txt

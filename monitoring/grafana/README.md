@@ -8,3 +8,5 @@ Persistent state: `/var/lib/grafana`.
 The template joins `services.network` as `grafana` and publishes no host port.
 
 Check ownership of the persistent data directory for the Grafana container user before activation.
+
+Copy [grafana.env.example](./examples/grafana.env.example) to /etc/grafana/grafana.env. Set a unique initial password before starting. For a proxy, set the external root URL and use `http://grafana:3000` on the shared bridge. Add only the data sources you run, such as `http://prometheus:9090` or `http://loki:3100`.

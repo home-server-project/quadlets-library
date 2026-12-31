@@ -1,0 +1,5 @@
+# Replace the hostname. The local CA must be trusted by the client.
+kuma.example.com {
+	tls internal
+	reverse_proxy uptime-kuma:3001
+}

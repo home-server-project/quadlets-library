@@ -8,3 +8,5 @@ Persistent state: `/var/lib/n8n`.
 The template joins `services.network` as `n8n`, publishes no host port, drops all Linux capabilities, enables no-new-privileges, and uses a local health check.
 
 Keep the live n8n SQLite database on local storage rather than NFS or another network filesystem.
+
+Copy [n8n.env.example](./examples/n8n.env.example) to the environment path above. Set N8N_ENCRYPTION_KEY with `openssl rand -hex 32` before first start and retain it with your backups. Match the editor and webhook URLs to the public origin and the proxy hop count to your deployment. The internal upstream is `http://n8n:5678`.
