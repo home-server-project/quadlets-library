@@ -1,0 +1,23 @@
+[Unit]
+Description=MKVToolNix web interface
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/mkvtoolnix /srv/media
+
+[Container]
+Image=docker.io/jlesage/mkvtoolnix:latest
+ContainerName=mkvtoolnix
+EnvironmentFile=/etc/mkvtoolnix/mkvtoolnix.env
+Environment=USER_ID=1000
+Environment=GROUP_ID=1000
+Environment=TZ=Etc/UTC
+Volume=/var/lib/mkvtoolnix:/config:Z
+Volume=/srv/media:/storage
+PublishPort=127.0.0.1:5802:5800
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
