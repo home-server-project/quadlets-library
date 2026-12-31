@@ -1,0 +1,27 @@
+[Unit]
+Description=wger web application
+Wants=network-online.target
+After=network-online.target wger-db.service wger-cache.service
+Requires=wger-db.service wger-cache.service
+RequiresMountsFor=/var/lib/wger/media /var/lib/wger/static
+
+[Container]
+Image=docker.io/wger/server:latest
+ContainerName=wger-web
+Network=wger.network
+EnvironmentFile=/etc/wger/db.env
+EnvironmentFile=/etc/wger/app.env
+Volume=/var/lib/wger/media:/home/wger/media:z
+Volume=/var/lib/wger/static:/home/wger/static:z
+Environment=DJANGO_PERFORM_MIGRATIONS=True
+Environment=DJANGO_COLLECTSTATIC_ON_STARTUP=True
+StopTimeout=60
+PublishPort=127.0.0.1:8010:8000
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target

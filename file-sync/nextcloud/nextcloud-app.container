@@ -1,0 +1,23 @@
+[Unit]
+Description=Nextcloud Apache server
+Wants=network-online.target
+After=network-online.target nextcloud-postgres.service nextcloud-redis.service
+Requires=nextcloud-postgres.service nextcloud-redis.service
+RequiresMountsFor=/var/lib/nextcloud/html
+
+[Container]
+Image=docker.io/library/nextcloud:35-apache
+ContainerName=nextcloud-app
+Network=nextcloud.network
+EnvironmentFile=/etc/nextcloud/postgres.env
+EnvironmentFile=/etc/nextcloud/app.env
+Volume=/var/lib/nextcloud/html:/var/www/html:Z
+PublishPort=127.0.0.1:11000:80
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,23 @@
+[Unit]
+Description=wger Celery worker
+Wants=network-online.target
+After=network-online.target wger-db.service wger-cache.service wger-web.service
+Requires=wger-db.service wger-cache.service wger-web.service
+RequiresMountsFor=/var/lib/wger/media /var/lib/wger/static
+
+[Container]
+Image=docker.io/wger/server:latest
+ContainerName=wger-celery
+Network=wger.network
+EnvironmentFile=/etc/wger/db.env
+EnvironmentFile=/etc/wger/app.env
+Volume=/var/lib/wger/media:/home/wger/media:z
+Volume=/var/lib/wger/static:/home/wger/static:ro,z
+Exec=/start-worker
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

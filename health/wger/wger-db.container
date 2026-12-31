@@ -1,0 +1,23 @@
+[Unit]
+Description=wger database
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/wger/postgres
+
+[Container]
+Image=docker.io/library/postgres:16-alpine
+ContainerName=wger-db
+Network=wger.network
+NetworkAlias=db
+EnvironmentFile=/etc/wger/db.env
+Volume=/var/lib/wger/postgres:/var/lib/postgresql/data:Z
+HealthCmd=pg_isready -U wger -d wger
+HealthInterval=10s
+HealthRetries=5
+
+[Service]
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
