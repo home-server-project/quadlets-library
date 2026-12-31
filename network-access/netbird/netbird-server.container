@@ -1,0 +1,23 @@
+[Unit]
+Description=NetBird combined server
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/var/lib/netbird /etc/netbird/config.yaml
+
+[Container]
+Image=docker.io/netbirdio/netbird-server:latest
+ContainerName=netbird-server
+Network=netbird.network
+Volume=/var/lib/netbird:/var/lib/netbird:Z
+Volume=/etc/netbird/config.yaml:/etc/netbird/config.yaml:ro,Z
+Exec=--config /etc/netbird/config.yaml
+PublishPort=127.0.0.1:8031:80
+PublishPort=3478:3478/udp
+
+[Service]
+Restart=always
+RestartSec=10
+TimeoutStartSec=900
+
+[Install]
+WantedBy=multi-user.target
