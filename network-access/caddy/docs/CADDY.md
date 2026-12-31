@@ -1,6 +1,6 @@
 # Caddy with Cloudflare DNS support
 
-This is an optional Caddy template using `ghcr.io/highwaytoit/caddy-cloudflare-build:latest`.
+This is an optional Caddy template using `ghcr.io/home-server-project/caddy-cloudflare:stable`.
 
 It is not required by the library. Administrators can use their own Caddy image or another reverse proxy.
 

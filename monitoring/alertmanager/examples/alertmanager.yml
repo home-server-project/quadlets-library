@@ -10,5 +10,5 @@ receivers:
   - name: telegram
     telegram_configs:
       - bot_token_file: /run/secrets/telegram-bot-token
-        chat_id: 123456789
+        chat_id: "REPLACE_WITH_INTEGER_CHAT_ID"
         send_resolved: true
