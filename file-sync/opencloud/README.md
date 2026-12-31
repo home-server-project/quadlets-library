@@ -21,3 +21,10 @@ Protect the generated credentials and configuration. Use the same image for init
 Copy opencloud-tika.container only if needed. Start it first, enable all three search settings in the environment file and restart OpenCloud. The base Tika image extracts text. Choose a compatible full variant for image OCR. Keep the extraction port private.
 
 See [initialization](https://docs.opencloud.eu/docs/admin/getting-started/container/docker) and the [search service example](https://github.com/opencloud-eu/opencloud-compose/blob/main/search/tika.yml).
+
+| Quadlet | Image tag |
+|---|---|
+| [opencloud-tika.container](./opencloud-tika.container) | `docker.io/apache/tika:4.2.0` |
+| [opencloud.container](./opencloud.container) | `docker.io/opencloudeu/opencloud-rolling:latest` |
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

@@ -10,3 +10,13 @@ Install all five containers and both networks. The web application connects to t
 For multilingual OCR, use space-separated extra language packs in PAPERLESS_OCR_LANGUAGES and a plus-separated selection such as `eng+tur+ces` in PAPERLESS_OCR_LANGUAGE. Keep the database, media, data and settings together in your backup plan.
 
 See the [upstream service layout](https://github.com/paperless-ngx/paperless-ngx/blob/v3.6.3/docker/compose/docker-compose.postgres-tika.yml) and [configuration reference](https://docs.paperless-ngx.com/configuration/).
+
+| Quadlet | Image tag |
+|---|---|
+| [paperless-broker.container](./paperless-broker.container) | `docker.io/valkey/valkey:9-alpine` |
+| [paperless-db.container](./paperless-db.container) | `docker.io/library/postgres:18` |
+| [paperless-gotenberg.container](./paperless-gotenberg.container) | `docker.io/gotenberg/gotenberg:8.38` |
+| [paperless-tika.container](./paperless-tika.container) | `docker.io/apache/tika:3.3.1.0` |
+| [paperless-web.container](./paperless-web.container) | `ghcr.io/paperless-ngx/paperless-ngx:latest` |
+
+[Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

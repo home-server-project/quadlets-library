@@ -1,0 +1,7 @@
+# Replace the disabled example account with a local account and password hash.
+users:
+  operator:
+    disabled: true
+    displayname: Operator
+    password: "REPLACE_WITH_GENERATED_PASSWORD_HASH"
+    email: operator@example.com

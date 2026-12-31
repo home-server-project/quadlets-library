@@ -10,7 +10,8 @@ ContainerName=alertmanager
 Network=services.network
 NetworkAlias=alertmanager
 Volume=/etc/alertmanager/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro,Z
-Volume=/etc/alertmanager/secrets/telegram-bot-token:/run/secrets/telegram-bot-token:ro,Z
+# Enable only with the Telegram receiver.
+# Volume=/etc/alertmanager/secrets/telegram-bot-token:/run/secrets/telegram-bot-token:ro,Z
 Volume=/var/lib/alertmanager:/alertmanager:Z
 
 [Service]
