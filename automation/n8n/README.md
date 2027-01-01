@@ -11,6 +11,12 @@ Keep the live n8n SQLite database on local storage rather than NFS or another ne
 
 Copy [n8n.env.example](./examples/n8n.env.example) to the environment path above. Set N8N_ENCRYPTION_KEY with `openssl rand -hex 32` before first start and retain it with your backups. Match the editor and webhook URLs to the public origin and the proxy hop count to your deployment. The internal upstream is `http://n8n:5678`.
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [n8n](https://docs.n8n.io/hosting/configuration/environment-variables/deployment/) | [n8n.env.example](./examples/n8n.env.example) → `/etc/n8n/n8n.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [n8n.container](./n8n.container) | `docker.io/n8nio/n8n:latest` |
