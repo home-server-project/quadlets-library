@@ -7,10 +7,8 @@ RequiresMountsFor=/var/lib/sonarr /srv/data
 [Container]
 Image=lscr.io/linuxserver/sonarr:latest
 ContainerName=sonarr
+EnvironmentFile=/etc/arr/sonarr.env
 Network=arr.network
-Environment=PUID=1000
-Environment=PGID=1000
-Environment=TZ=Etc/UTC
 Volume=/var/lib/sonarr:/config:Z
 Volume=/srv/data:/data:z
 PublishPort=127.0.0.1:8989:8989

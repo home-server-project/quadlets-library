@@ -1,6 +1,6 @@
 # Prowlarr, Sonarr and Radarr
 
-Copy arr.network and the containers you need. Open the local web interfaces on ports 9696, 8989 and 7878 respectively. Configure authentication before allowing remote access. Use service names on the network, for example `http://sonarr:8989`, `http://radarr:7878` and `http://prowlarr:9696`. Enter API keys in the application settings.
+Copy arr.network and the containers you need. Each app has a separate file under /etc/arr. Keep PUID and PGID aligned with shared storage and choose a time zone in each file. Open the local web interfaces on ports 9696, 8989 and 7878 respectively. Configure authentication before allowing remote access. Use service names on the network, for example `http://sonarr:8989`, `http://radarr:7878` and `http://prowlarr:9696`. Enter API keys in the application settings.
 
 ## Shared storage
 
@@ -15,6 +15,14 @@ For the [qBittorrent template](../../downloads/qbittorrent/), make these changes
 3. Start Gluetun before qBittorrent. From Sonarr and Radarr use host `gluetun` and port 8080 with the client's credentials. The host loopback binding is for local administration. Verify VPN routing before use.
 
 See the LinuxServer image guides for [Prowlarr](https://docs.linuxserver.io/images/docker-prowlarr/), [Sonarr](https://docs.linuxserver.io/images/docker-sonarr/) and [Radarr](https://docs.linuxserver.io/images/docker-radarr/).
+
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [prowlarr](https://docs.linuxserver.io/images/docker-prowlarr/) | [prowlarr.env.example](./examples/prowlarr.env.example) → `/etc/arr/prowlarr.env` |
+| [radarr](https://docs.linuxserver.io/images/docker-radarr/) | [radarr.env.example](./examples/radarr.env.example) → `/etc/arr/radarr.env` |
+| [sonarr](https://docs.linuxserver.io/images/docker-sonarr/) | [sonarr.env.example](./examples/sonarr.env.example) → `/etc/arr/sonarr.env` |
 
 | Quadlet | Image tag |
 |---|---|
