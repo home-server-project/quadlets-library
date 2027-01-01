@@ -1,8 +1,5 @@
-base-url: "https://notify.example.com"
 listen-http: ":2586"
 cache-file: "/var/cache/ntfy/cache.db"
 auth-file: "/var/lib/ntfy/user.db"
 auth-default-access: "deny-all"
 enable-signup: false
-# Optional external wake-up forwarding for iOS
-# upstream-base-url: "https://ntfy.sh"
