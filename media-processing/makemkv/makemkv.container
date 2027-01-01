@@ -8,9 +8,6 @@ RequiresMountsFor=/var/lib/makemkv /srv/media
 Image=docker.io/jlesage/makemkv:v26.09.1
 ContainerName=makemkv
 EnvironmentFile=/etc/makemkv/makemkv.env
-Environment=USER_ID=1000
-Environment=GROUP_ID=1000
-Environment=TZ=Etc/UTC
 Volume=/var/lib/makemkv:/config:Z
 Volume=/srv/media:/storage
 PublishPort=127.0.0.1:5801:5800
