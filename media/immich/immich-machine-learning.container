@@ -7,6 +7,7 @@ RequiresMountsFor=/var/lib/immich/cache
 [Container]
 Image=ghcr.io/immich-app/immich-machine-learning:v3
 ContainerName=immich-machine-learning
+EnvironmentFile=/etc/immich/machine-learning.env
 Network=immich.network
 Volume=/var/lib/immich/cache:/cache:Z
 

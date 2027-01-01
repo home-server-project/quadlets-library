@@ -7,9 +7,9 @@ RequiresMountsFor=/var/lib/audiobookshelf/config /var/lib/audiobookshelf/metadat
 [Container]
 Image=ghcr.io/advplyr/audiobookshelf:latest
 ContainerName=audiobookshelf
-Environment=AUDIOBOOKSHELF_UID=1000
-Environment=AUDIOBOOKSHELF_GID=1000
-Environment=TZ=Etc/UTC
+# Optional. Grant this account access to the mounted paths first.
+# User=1000:1000
+EnvironmentFile=/etc/audiobookshelf/audiobookshelf.env
 Volume=/var/lib/audiobookshelf/config:/config:Z
 Volume=/var/lib/audiobookshelf/metadata:/metadata:Z
 Volume=/srv/media/audiobooks:/audiobooks

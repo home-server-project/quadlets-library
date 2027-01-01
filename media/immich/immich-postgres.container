@@ -9,11 +9,6 @@ Image=ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@sha256:bcf6
 ContainerName=immich-postgres
 Network=immich.network
 EnvironmentFile=/etc/immich/postgres.env
-Environment=POSTGRES_USER=immich
-Environment=POSTGRES_DB=immich
-Environment=POSTGRES_INITDB_ARGS=--data-checksums
-# Set DB_STORAGE_TYPE to HDD for spinning disks.
-Environment=DB_STORAGE_TYPE=SSD
 ShmSize=128m
 Volume=/var/lib/immich/postgres:/var/lib/postgresql/data:Z
 
