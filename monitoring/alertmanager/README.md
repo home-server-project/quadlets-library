@@ -14,6 +14,12 @@ Copy [alertmanager.yml](./examples/alertmanager.yml) into /etc/alertmanager. Che
 
 Use [alertmanager-telegram.yml.example](./examples/alertmanager-telegram.yml.example) instead of the local configuration. Replace the entire quoted chat ID with an unquoted integer. Store the bot token in /etc/alertmanager/secrets/telegram-bot-token, grant read access to the container user and uncomment the matching Volume line. Check the finished file with `amtool check-config` and confirm delivery of a test alert.
 
+## Runtime configuration
+
+| Upstream reference | Native settings |
+|---|---|
+| [alertmanager](https://prometheus.io/docs/alerting/latest/configuration/) | Use alertmanager.yml for receivers and routing. The optional Telegram token uses a separate mounted file. |
+
 | Quadlet | Image tag |
 |---|---|
 | [alertmanager.container](./alertmanager.container) | `docker.io/prom/alertmanager:latest` |

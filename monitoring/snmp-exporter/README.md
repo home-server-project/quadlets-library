@@ -9,6 +9,12 @@ The template joins `services.network` as `snmp-exporter` and does not publish po
 
 Copy [snmp.env.example](./examples/snmp.env.example) and [snmp-auth.yml](./examples/snmp-auth.yml) to the paths above. Set both local passwords and match the security name and algorithms to the device. Use the monitoring_v3 auth profile in the scrape request.
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [snmp-exporter](https://github.com/prometheus/snmp_exporter) | [snmp.env.example](./examples/snmp.env.example) → `/etc/snmp-exporter/snmp.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [snmp-exporter.container](./snmp-exporter.container) | `quay.io/prometheus/snmp-exporter:latest` |

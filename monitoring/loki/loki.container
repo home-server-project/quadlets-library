@@ -7,11 +7,12 @@ RequiresMountsFor=/var/lib/loki
 [Container]
 Image=docker.io/grafana/loki:latest
 ContainerName=loki
+EnvironmentFile=/etc/loki/loki.env
 Network=services.network
 NetworkAlias=loki
 Volume=/etc/loki/loki.yml:/etc/loki/local-config.yaml:ro,Z
 Volume=/var/lib/loki:/loki:Z
-Exec=-config.file=/etc/loki/local-config.yaml
+Exec=-config.file=/etc/loki/local-config.yaml -config.expand-env=true
 
 [Service]
 Restart=always

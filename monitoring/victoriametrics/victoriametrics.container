@@ -7,10 +7,11 @@ RequiresMountsFor=/var/lib/victoriametrics
 [Container]
 Image=docker.io/victoriametrics/victoria-metrics:latest
 ContainerName=victoriametrics
+EnvironmentFile=/etc/victoriametrics/victoriametrics.env
 Network=services.network
 NetworkAlias=victoriametrics
 Volume=/var/lib/victoriametrics:/victoria-metrics-data:Z
-Exec=-storageDataPath=/victoria-metrics-data -httpListenAddr=:8428
+Exec=-envflag.enable -envflag.prefix=VM_
 
 [Service]
 Restart=always

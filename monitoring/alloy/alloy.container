@@ -6,6 +6,7 @@ After=network-online.target
 [Container]
 Image=docker.io/grafana/alloy:latest
 ContainerName=alloy
+EnvironmentFile=/etc/alloy/alloy.env
 Network=services.network
 NetworkAlias=alloy
 SecurityLabelDisable=true
