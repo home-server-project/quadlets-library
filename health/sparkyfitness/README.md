@@ -6,6 +6,14 @@ Generate independent values for the application database password, API encryptio
 
 Only the frontend publishes a port. The database health check reports readiness. Service ordering alone does not guarantee the database has finished initializing.
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [sparkyfitness-db](https://github.com/docker-library/docs/blob/master/postgres/README.md) | [db.env.example](./examples/db.env.example) → `/etc/sparkyfitness/db.env` |
+| [sparkyfitness-frontend](https://github.com/CodeWithCJ/SparkyFitness/blob/main/docker/docker-compose.prod.yml) | [frontend.env.example](./examples/frontend.env.example) → `/etc/sparkyfitness/frontend.env` |
+| [sparkyfitness-server](https://github.com/CodeWithCJ/SparkyFitness/blob/main/docker/docker-compose.prod.yml) | [server.env.example](./examples/server.env.example) → `/etc/sparkyfitness/server.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [sparkyfitness-db.container](./sparkyfitness-db.container) | `docker.io/library/postgres:16-alpine` |
