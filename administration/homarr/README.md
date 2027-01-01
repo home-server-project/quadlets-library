@@ -6,6 +6,12 @@ Complete onboarding at http://127.0.0.1:7575. The dashboard works without a cont
 
 See [Homarr installation](https://homarr.dev/docs/getting-started/installation/docker/).
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [homarr](https://homarr.dev/docs/advanced/environment-variables/) | [homarr.env.example](./examples/homarr.env.example) → `/etc/homarr/homarr.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [homarr.container](./homarr.container) | `ghcr.io/homarr-labs/homarr:latest` |

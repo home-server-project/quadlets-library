@@ -1,9 +1,9 @@
 # Single node. Restrict network membership to trusted clients.
 auth_enabled: false
 server:
-  http_listen_port: 3100
+  http_listen_port: ${LOKI_HTTP_PORT:-3100}
 common:
-  path_prefix: /loki
+  path_prefix: ${LOKI_STORAGE_PATH:-/loki}
   replication_factor: 1
   ring:
     instance_addr: 127.0.0.1
@@ -11,8 +11,8 @@ common:
       store: inmemory
   storage:
     filesystem:
-      chunks_directory: /loki/chunks
-      rules_directory: /loki/rules
+      chunks_directory: ${LOKI_STORAGE_PATH:-/loki}/chunks
+      rules_directory: ${LOKI_STORAGE_PATH:-/loki}/rules
 schema_config:
   configs:
     - from: "2024-01-01"

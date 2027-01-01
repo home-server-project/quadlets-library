@@ -9,8 +9,8 @@ After=network-online.target sshd.service
 [Container]
 Image=quay.io/cockpit/ws:latest
 ContainerName=cockpit-ws
+EnvironmentFile=/etc/cockpit/cockpit.env
 Volume=/:/host
-Environment=NAME=cockpit-ws
 Exec=/container/label-run
 PodmanArgs=--privileged --pid=host
 

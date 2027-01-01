@@ -1,12 +1,12 @@
 // Limit collection to one unit. Replace the filter for your deployment.
 loki.source.journal "selected" {
-  matches    = "_SYSTEMD_UNIT=alloy.service"
+  matches    = sys.env("ALLOY_JOURNAL_MATCH")
   labels     = { job = "journal" }
   forward_to = [loki.write.local.receiver]
 }
 
 loki.write "local" {
   endpoint {
-    url = "http://loki:3100/loki/api/v1/push"
+    url = sys.env("ALLOY_LOKI_URL")
   }
 }

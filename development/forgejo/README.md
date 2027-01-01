@@ -10,4 +10,10 @@ For optional Git over SSH, disable the DISABLE_SSH flag and publish a free host 
 
 [Upstream documentation](https://forgejo.org/docs/latest/admin/installation/docker/)
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [forgejo](https://forgejo.org/docs/latest/admin/installation/docker/) | [forgejo.env.example](./examples/forgejo.env.example) → `/etc/forgejo/forgejo.env` |
+
 [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

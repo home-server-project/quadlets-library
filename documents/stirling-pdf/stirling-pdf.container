@@ -7,6 +7,7 @@ RequiresMountsFor=/etc/stirling-pdf/configs /var/lib/stirling-pdf/logs /var/lib/
 [Container]
 Image=docker.stirlingpdf.com/stirlingtools/stirling-pdf:latest
 ContainerName=stirling-pdf
+EnvironmentFile=/etc/stirling-pdf/stirling-pdf.env
 Volume=/etc/stirling-pdf/configs:/configs:Z
 Volume=/var/lib/stirling-pdf/logs:/logs:Z
 Volume=/var/lib/stirling-pdf/customFiles:/customFiles:Z

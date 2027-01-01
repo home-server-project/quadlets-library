@@ -22,6 +22,12 @@ tls {
 
 Use [networking guidance](../../NETWORKING.md) when proxying a service that publishes only to host loopback.
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [caddy](https://github.com/caddy-dns/cloudflare) | [caddy.env.example](./examples/caddy.env.example) → `/etc/caddy/caddy.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [caddy.container](./caddy.container) | `ghcr.io/home-server-project/caddy-cloudflare:stable` |

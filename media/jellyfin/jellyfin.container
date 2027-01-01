@@ -7,7 +7,7 @@ RequiresMountsFor=/var/lib/jellyfin/config /var/lib/jellyfin/cache /srv/media
 [Container]
 Image=docker.io/jellyfin/jellyfin:latest
 ContainerName=jellyfin
-Environment=TZ=Etc/UTC
+EnvironmentFile=/etc/jellyfin/jellyfin.env
 Volume=/var/lib/jellyfin/config:/config:Z
 Volume=/var/lib/jellyfin/cache:/cache:Z
 Volume=/srv/media:/media:ro

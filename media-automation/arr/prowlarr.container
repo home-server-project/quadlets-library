@@ -7,10 +7,8 @@ RequiresMountsFor=/var/lib/prowlarr
 [Container]
 Image=lscr.io/linuxserver/prowlarr:latest
 ContainerName=prowlarr
+EnvironmentFile=/etc/arr/prowlarr.env
 Network=arr.network
-Environment=PUID=1000
-Environment=PGID=1000
-Environment=TZ=Etc/UTC
 Volume=/var/lib/prowlarr:/config:Z
 PublishPort=127.0.0.1:9696:9696
 

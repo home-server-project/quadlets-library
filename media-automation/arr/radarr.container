@@ -7,10 +7,8 @@ RequiresMountsFor=/var/lib/radarr /srv/data
 [Container]
 Image=lscr.io/linuxserver/radarr:latest
 ContainerName=radarr
+EnvironmentFile=/etc/arr/radarr.env
 Network=arr.network
-Environment=PUID=1000
-Environment=PGID=1000
-Environment=TZ=Etc/UTC
 Volume=/var/lib/radarr:/config:Z
 Volume=/srv/data:/data:z
 PublishPort=127.0.0.1:7878:7878

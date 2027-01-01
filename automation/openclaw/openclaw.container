@@ -10,17 +10,6 @@ ContainerName=openclaw
 Network=services.network
 NetworkAlias=openclaw
 EnvironmentFile=/etc/openclaw/openclaw.env
-Environment=HOME=/home/node
-Environment=OPENCLAW_HOME=/home/node
-Environment=OPENCLAW_STATE_DIR=/home/node/.openclaw
-Environment=OPENCLAW_CONFIG_PATH=/home/node/.openclaw/openclaw.json
-Environment=OPENCLAW_CONFIG_DIR=/home/node/.openclaw
-Environment=OPENCLAW_WORKSPACE_DIR=/home/node/.openclaw/workspace
-Environment=OPENCLAW_GATEWAY_PORT=18789
-Environment=OPENCLAW_DISABLE_BONJOUR=1
-Environment=OPENCLAW_NO_RESPAWN=1
-Environment=OPENCLAW_CONFIG_READONLY=1
-Environment=TZ=UTC
 Volume=/var/lib/openclaw:/home/node/.openclaw:Z
 Volume=/var/lib/openclaw-auth:/home/node/.config/openclaw:Z
 DropCapability=all

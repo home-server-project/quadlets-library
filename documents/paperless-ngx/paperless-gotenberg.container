@@ -6,8 +6,9 @@ After=network-online.target
 [Container]
 Image=docker.io/gotenberg/gotenberg:8.38
 ContainerName=paperless-gotenberg
+EnvironmentFile=/etc/paperless/gotenberg.env
 Network=paperless-processing.network
-Exec=gotenberg --chromium-disable-javascript=true --chromium-allow-list=^file:///tmp/.*
+Exec=gotenberg
 
 [Service]
 Restart=always

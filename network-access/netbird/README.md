@@ -10,6 +10,13 @@ Install netbird.network and both containers. Copy config.yaml.example and dashbo
 
 See the [external proxy guide](https://docs.netbird.io/selfhosted/reverse-proxy) and the [upstream configuration generator](https://github.com/netbirdio/netbird/blob/v0.86.1/infrastructure_files/getting-started.sh).
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [netbird-dashboard](https://github.com/netbirdio/netbird/blob/main/infrastructure_files/getting-started.sh) | [dashboard.env.example](./examples/dashboard.env.example) → `/etc/netbird/dashboard.env` |
+| [netbird-server](https://docs.netbird.io/selfhosted/reverse-proxy) | Use config.yaml for the server, keys and identity provider. Only the dashboard reads dashboard.env. |
+
 | Quadlet | Image tag |
 |---|---|
 | [netbird-dashboard.container](./netbird-dashboard.container) | `docker.io/netbirdio/dashboard:latest` |

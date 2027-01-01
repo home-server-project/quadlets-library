@@ -8,4 +8,10 @@ Route a trusted TLS proxy to the loopback listener on port 8222. Public registra
 
 [Upstream documentation](https://github.com/dani-garcia/vaultwarden/wiki)
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [vaultwarden](https://github.com/dani-garcia/vaultwarden/blob/main/.env.template) | [vaultwarden.env.example](./examples/vaultwarden.env.example) → `/etc/vaultwarden/vaultwarden.env` |
+
 [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

@@ -10,6 +10,12 @@ Review the trust boundary before exposing TCP 9090 and restrict access to intend
 
 For local-only access use `Exec=/container/label-run --address 127.0.0.1` and connect to https://127.0.0.1:9090. Confirm host SSH authentication is configured for the intended accounts. See [upstream deployment modes](https://github.com/cockpit-project/cockpit/blob/main/containers/ws/README.md).
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [cockpit](https://github.com/cockpit-project/cockpit/blob/main/containers/ws/Containerfile) | [cockpit.env.example](./examples/cockpit.env.example) → `/etc/cockpit/cockpit.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [cockpit.container](./cockpit.container) | `quay.io/cockpit/ws:latest` |
