@@ -8,12 +8,8 @@ RequiresMountsFor=/var/lib/qbittorrent /srv/downloads
 [Container]
 Image=lscr.io/linuxserver/qbittorrent:latest
 ContainerName=qbittorrent
+EnvironmentFile=/etc/qbittorrent/qbittorrent.env
 Network=container:gluetun
-Environment=PUID=1000
-Environment=PGID=1000
-Environment=TZ=Etc/UTC
-Environment=WEBUI_PORT=8080
-Environment=TORRENTING_PORT=6881
 Volume=/var/lib/qbittorrent:/config:Z
 Volume=/srv/downloads:/downloads
 
