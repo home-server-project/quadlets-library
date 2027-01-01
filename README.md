@@ -9,6 +9,10 @@ Reusable Podman Quadlets for self-hosted applications. The [catalog](./CATALOG.m
 3. Review [networking and ports](./NETWORKING.md). Choose a proxy or direct access path and check for port conflicts.
 4. Follow the [activation steps](./CONFIGURATION.md#activation-and-boot). Templates are inactive in the repository. Installed containers can start at boot.
 
+## Environment examples
+
+Each application README lists the local configuration for every container, with links to the matching examples and upstream references. [Review the migration notes](./CONFIGURATION.md#updating-a-local-copy) before replacing an installed Quadlet.
+
 ## Library conventions
 
 - Each service directory has a README and one or more Quadlet files. Optional settings and starter configurations live under `examples/`.
