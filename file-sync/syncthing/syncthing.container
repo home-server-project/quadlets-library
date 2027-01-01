@@ -7,8 +7,7 @@ RequiresMountsFor=/var/lib/syncthing/config /srv/sync
 [Container]
 Image=docker.io/syncthing/syncthing:latest
 ContainerName=syncthing
-Environment=PUID=1000
-Environment=PGID=1000
+EnvironmentFile=/etc/syncthing/syncthing.env
 Volume=/var/lib/syncthing/config:/var/syncthing/config:Z
 Volume=/srv/sync:/var/syncthing/data
 PublishPort=127.0.0.1:8384:8384

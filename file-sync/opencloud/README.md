@@ -22,6 +22,13 @@ Copy opencloud-tika.container only if needed. Start it first, enable all three s
 
 See [initialization](https://docs.opencloud.eu/docs/admin/getting-started/container/docker) and the [search service example](https://github.com/opencloud-eu/opencloud-compose/blob/main/search/tika.yml).
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [opencloud-tika](https://github.com/opencloud-eu/opencloud-compose/blob/main/search/tika.yml) | Use the image defaults. Enable search and set the Tika endpoint in opencloud.env. |
+| [opencloud](https://github.com/opencloud-eu/opencloud-compose/blob/main/docker-compose.yml) | [opencloud.env.example](./examples/opencloud.env.example) → `/etc/opencloud/opencloud.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [opencloud-tika.container](./opencloud-tika.container) | `docker.io/apache/tika:4.2.0` |
