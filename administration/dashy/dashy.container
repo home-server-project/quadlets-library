@@ -7,9 +7,7 @@ RequiresMountsFor=/var/lib/dashy
 [Container]
 Image=docker.io/lissy93/dashy:latest
 ContainerName=dashy
-Environment=PUID=1000
-Environment=PGID=1000
-Environment=NODE_ENV=production
+EnvironmentFile=/etc/dashy/dashy.env
 Volume=/var/lib/dashy:/app/user-data:Z
 PublishPort=127.0.0.1:8085:8080
 
