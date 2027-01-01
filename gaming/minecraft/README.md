@@ -18,6 +18,12 @@ DNS=192.0.2.1
 
 A direct network attachment bypasses host port publishing. Allow only the game port from clients and block RCON on the DMZ firewall.
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [minecraft](https://docker-minecraft-server.readthedocs.io/en/latest/variables/) | [minecraft.env.example](./examples/minecraft.env.example) → `/etc/minecraft/minecraft.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [minecraft.container](./minecraft.container) | `docker.io/itzg/minecraft-server:stable` |
