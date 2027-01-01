@@ -8,4 +8,10 @@ Check tunnel connectivity before starting [qBittorrent](../../downloads/qbittorr
 
 [Upstream documentation](https://github.com/qdm12/gluetun-wiki)
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [gluetun](https://github.com/qdm12/gluetun-wiki/blob/latest/setup/options/wireguard.md) | [gluetun.env.example](./examples/gluetun.env.example) → `/etc/gluetun/gluetun.env` |
+
 [Configuration](../../CONFIGURATION.md) · [Networking](../../NETWORKING.md) · [Catalog](../../CATALOG.md)

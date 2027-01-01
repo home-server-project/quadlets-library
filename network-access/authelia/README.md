@@ -18,6 +18,12 @@ The template joins `services.network` as `authelia` and also publishes `127.0.0.
 
 The sample permits one-factor access to one named application and denies other domains. See [Authelia configuration](https://www.authelia.com/configuration/prologue/introduction/).
 
+## Runtime configuration
+
+| Upstream reference | Local configuration |
+|---|---|
+| [authelia](https://www.authelia.com/configuration/methods/secrets/) | [authelia.env.example](./examples/authelia.env.example) → `/etc/authelia/authelia.env` |
+
 | Quadlet | Image tag |
 |---|---|
 | [authelia.container](./authelia.container) | `docker.io/authelia/authelia:latest` |

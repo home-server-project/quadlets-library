@@ -8,6 +8,12 @@ For optional host networking, remove every PublishPort entry and use `Network=ho
 
 See the [upstream networking guide](https://github.com/AdguardTeam/AdGuardHome/wiki/Docker).
 
+## Runtime configuration
+
+| Upstream reference | Native settings |
+|---|---|
+| [adguard-home](https://github.com/AdguardTeam/AdGuardHome/wiki/Docker) | Use the setup wizard and the persisted AdGuardHome.yaml. Stop the service before editing the file. |
+
 | Quadlet | Image tag |
 |---|---|
 | [adguard-home.container](./adguard-home.container) | `docker.io/adguard/adguardhome:latest` |
